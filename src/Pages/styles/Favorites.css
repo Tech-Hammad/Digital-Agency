@@ -1,0 +1,145 @@
+.favorites-page {
+  padding: 64px 32px;
+  background: var(--light);
+}
+
+.favorites-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.favorites-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.favorites-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 32px;
+  text-align: center;
+  background: var(--white);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.favorites-empty svg {
+  color: var(--primary);
+  margin-bottom: 24px;
+  opacity: 0.5;
+}
+
+.favorites-empty-text {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.favorites-empty-subtext {
+  font-size: 16px;
+  color: var(--dark);
+  margin-bottom: 32px;
+}
+
+.favorites-empty-link {
+  display: inline-block;
+  background: var(--primary);
+  color: var(--white);
+  text-decoration: none;
+  padding: 12px 32px;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.favorites-empty-link:hover {
+  background: var(--dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.favorite-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--white);
+  padding: 24px 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(19, 99, 198, 0.1);
+}
+
+.favorite-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-color: var(--primary);
+}
+
+.favorite-item-link {
+  flex: 1;
+  text-decoration: none;
+}
+
+.favorite-item-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--dark);
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.favorite-item-link:hover .favorite-item-title {
+  color: var(--primary);
+}
+
+.favorite-remove-btn {
+  background: transparent;
+  border: 1px solid var(--dark);
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--dark);
+  margin-left: 16px;
+}
+
+.favorite-remove-btn:hover {
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .favorites-page {
+    padding: 32px 16px;
+  }
+
+  .favorites-title {
+    font-size: 32px;
+  }
+
+  .favorite-item {
+    padding: 16px 24px;
+  }
+
+  .favorite-item-title {
+    font-size: 17px;
+  }
+}
+

@@ -1,0 +1,99 @@
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #329235;
+    transition: 0.3s ease;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 80px;
+}
+
+.th {
+    background: #4CAF50;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+input, select{
+    margin-right: 10px;
+}
+
+.statusBox{
+  padding:15px;
+  margin:20px 0;
+  background:#f0fdf4;
+  border:1px solid #4CAF50;
+}
+
+.active{
+  background:#c8f7c5;
+  font-weight:bold;
+}
+
+.todayPrayers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.prayerItem {
+  padding: 12px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.prayerName {
+  display: block;
+  font-weight: 600;
+  color: #333;
+}
+
+.prayerTime {
+  font-size: 14px;
+  color: #555;
+}
+
+.activePrayer {
+  background: #4CAF50;
+  color: white;
+  border-color: #2e7d32;
+  transform: scale(1.05);
+}
+
+.activePrayer .prayerName,
+.activePrayer .prayerTime {
+  color: white;
+}
+
+.nextPrayer {
+  background: #e8f5e9;
+  border-color: #81c784;
+  font-weight: bold;
+}

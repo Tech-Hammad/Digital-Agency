@@ -1,0 +1,57 @@
+.case-tagline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 36px 42px;
+  margin: 60px 0;
+  border: 2px solid var(--primary);
+  border-radius: 14px;
+}
+
+.case-left {
+  max-width: 70%;
+}
+
+.case-label {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.case-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.case-subtitle {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.case-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.case-btn:hover {
+  background-color: var(--dark);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,24 @@
+.logos {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.logo-items {
+  display: inline-flex;
+  gap: 50px;
+  animation: slide 25s linear infinite;
+}
+
+.logo-items img {
+  height: 90px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.logo-items img:hover {
+  transform: scale(1.1);
+}
